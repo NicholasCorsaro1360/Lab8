@@ -1,6 +1,6 @@
 import java.util.Scanner;
 /**
- * Write a description of class PostFixCalculator here.
+ * This class takes in a postfix expression and evalutes it.
  *
  * @author Nicholas Corsaro
  * @version 12/2/2026
